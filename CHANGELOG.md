@@ -5,6 +5,13 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) — SemVer.
 
 ---
 
+## [0.2.1](https://github.com/codinglombok/LombokAlgoritma/compare/v0.2.0...v0.2.1) (2026-12-10)
+
+
+### Fixed
+
+* resolve CI and dependency audit failures ([969fb30](https://github.com/codinglombok/LombokAlgoritma/commit/969fb30071a1f046b027b412aceb1449ba0cf431))
+
 ## [0.2.0](https://github.com/LombokEcosystem/LombokAlgoritma/compare/v0.1.0...v0.2.0) (2026-09-30)
 
 

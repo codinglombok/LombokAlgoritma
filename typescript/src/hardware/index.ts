@@ -91,12 +91,10 @@ export function detectSimd(): SimdCapabilities {
 /** Memory pool allocator backed by ArrayBuffer */
 export class MemoryPool {
   private readonly buffer: ArrayBuffer;
-  private readonly view: DataView;
   private offset = 0;
 
   constructor(sizeBytes: number) {
     this.buffer = new ArrayBuffer(sizeBytes);
-    this.view = new DataView(this.buffer);
   }
 
   alloc(bytes: number, align = 8): number {

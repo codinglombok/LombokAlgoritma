@@ -83,6 +83,6 @@ mod tests {
         assert_eq!(got, [1, 2, 3]);
         ac.add_pattern("a");
         assert_eq!(ac.search("a").len(), 1);
-        assert!(AhoCorasick::default().search("abc").is_empty());
+        assert_eq!(AhoCorasick::default().search("abc").len(), 0);
     }
 }
