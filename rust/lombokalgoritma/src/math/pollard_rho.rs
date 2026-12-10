@@ -76,9 +76,9 @@ mod tests {
     use super::*;
     #[test]
     fn factors() {
-        assert!(factorize(0).is_empty());
-        assert!(factorize(1).is_empty());
-        assert!(factorize(-1).is_empty());
+        assert_eq!(factorize(0), Vec::<u64>::new());
+        assert_eq!(factorize(1), Vec::<u64>::new());
+        assert_eq!(factorize(-1), Vec::<u64>::new());
         assert_eq!(factorize(-12), [2, 2, 3]);
         assert_eq!(factorize(600_851_475_143), [71, 839, 1471, 6857]);
         assert_eq!(factorize(i64::MAX), [7, 7, 73, 127, 337, 92737, 649_657]);

@@ -55,12 +55,12 @@ mod tests {
     use super::*;
     #[test]
     fn sieves() {
-        assert!(sieve(0).is_empty());
-        assert!(sieve(1).is_empty());
+        assert_eq!(sieve(0), Vec::<usize>::new());
+        assert_eq!(sieve(1), Vec::<usize>::new());
         assert_eq!(sieve(30), [2, 3, 5, 7, 11, 13, 17, 19, 23, 29]);
         assert_eq!(segmented_sieve(0, 30), [2, 3, 5, 7, 11, 13, 17, 19, 23, 29]);
-        assert!(segmented_sieve(1, 1).is_empty());
-        assert!(segmented_sieve(10, 5).is_empty());
+        assert_eq!(segmented_sieve(1, 1), Vec::<u64>::new());
+        assert_eq!(segmented_sieve(10, 5), Vec::<u64>::new());
         assert_eq!(segmented_sieve(24, 30), [29]);
         assert_eq!(segmented_sieve(2, 2), [2]);
         let big = segmented_sieve(1_000_000, 1_000_100);
