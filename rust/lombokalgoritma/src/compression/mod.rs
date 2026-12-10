@@ -27,7 +27,7 @@ mod tests {
 
     #[test]
     fn rle() {
-        assert!(rle_encode(&[]).is_empty());
+        assert_eq!(rle_encode(&[]), Vec::<u8>::new());
         assert_eq!(rle_encode(b"AAAB"), [3, b'A', 1, b'B']);
         assert_eq!(rle_encode(&[0; 300]), [255, 0, 45, 0]);
         let s = sample();

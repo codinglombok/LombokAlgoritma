@@ -1,6 +1,6 @@
 {
   "name": "lombokalgoritma",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "LombokAlgoritma — deterministic, zero-dependency algorithm library (sort, search, graph, math, string, data structures, ML). TypeScript reference of the Lombok Ecosystem.",
   "author": "codinglombok <codinglombok@gmail.com>",
   "license": "Apache-2.0 OR MIT",
@@ -147,12 +147,13 @@
     "@types/node": "^26.6.2",
     "@typescript-eslint/eslint-plugin": "^8.0.0",
     "@typescript-eslint/parser": "^8.0.0",
-    "@vitest/coverage-v8": "^5.0.2",
+    "@vitest/coverage-v8": "^5.0.3",
     "eslint": "^10.11.0",
-    "tsup": "^8.0.0",
+    "tsup": "^9.0.0",
     "tsx": "^4.0.0",
     "typescript": "^5.9.3",
-    "vitest": "^5.0.2"
+    "vite": "^8.3.5",
+    "vitest": "^5.0.3"
   },
   "overrides": {
     "esbuild": "^0.28.1"

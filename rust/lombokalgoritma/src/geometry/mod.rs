@@ -30,7 +30,7 @@ mod tests {
     fn cross_and_hull() {
         assert_eq!(cross(p(0.0, 0.0), p(1.0, 0.0), p(0.0, 1.0)), 1.0);
         assert_eq!(cross(p(1.0, 1.0), p(2.0, 2.0), p(3.0, 3.0)), 0.0);
-        assert!(convex_hull(&[]).is_empty());
+        assert_eq!(convex_hull(&[]), Vec::<Point2D>::new());
         assert_eq!(
             convex_hull(&[p(2.0, 1.0), p(1.0, 1.0)]),
             vec![p(1.0, 1.0), p(2.0, 1.0)]
