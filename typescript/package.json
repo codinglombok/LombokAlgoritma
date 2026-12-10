@@ -1,6 +1,6 @@
 {
   "name": "lombokalgoritma",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "LombokAlgoritma — deterministic, zero-dependency algorithm library (sort, search, graph, math, string, data structures, ML). TypeScript reference of the Lombok Ecosystem.",
   "author": "codinglombok <codinglombok@gmail.com>",
   "license": "Apache-2.0 OR MIT",
