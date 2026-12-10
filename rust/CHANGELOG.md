@@ -3,6 +3,13 @@
 Maintained by release-please (tags `rust-vX.Y.Z`). See the repository [CHANGELOG](../CHANGELOG.md) for the
 full history.
 
+## [0.2.1](https://github.com/codinglombok/LombokAlgoritma/compare/rust-v0.2.0...rust-v0.2.1) (2026-12-10)
+
+
+### Fixed
+
+* resolve CI and dependency audit failures ([969fb30](https://github.com/codinglombok/LombokAlgoritma/commit/969fb30071a1f046b027b412aceb1449ba0cf431))
+
 ## [0.2.0](https://github.com/LombokEcosystem/LombokAlgoritma/compare/rust-v0.1.0...rust-v0.2.0) (2026-09-30)
 
 

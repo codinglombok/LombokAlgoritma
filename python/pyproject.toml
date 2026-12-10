@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name        = "lombokalgoritma"
-version     = "0.2.0"
+version     = "0.2.1"
 description = "LombokAlgoritma — deterministic algorithm library (Python port), zero runtime dependencies."
 readme      = "README.md"
 license     = "Apache-2.0 OR MIT"
