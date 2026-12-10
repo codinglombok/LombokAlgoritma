@@ -28,7 +28,7 @@ from .search import binary_search, lower_bound
 from .sort import mergesort, quicksort, timsort
 from .string import jaro_winkler, kmp_search, levenshtein
 
-__version__ = "0.2.0"  # x-release-please-version
+__version__ = "0.2.1"  # x-release-please-version
 __all__ = [
     "AlgoError",
     "ErrorCode",
